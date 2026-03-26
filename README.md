@@ -51,4 +51,5 @@ Projeto criado com fins educacionais, onde foram aplicados:
 ```bash
 git clone https://github.com/Erick-CamposDev/MEGA-MENU
 
+```
 
